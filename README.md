@@ -8,9 +8,9 @@
 
 点下面链接直接下载 IPA 文件：
 
-- [蓝奏优享 IPA 下载](https://github.com/h9fd69bvbx-cell/lanzou-ipa/releases/download/lanzou-v1-9/LanzouWrapper.ipa) — 打开蓝奏优享网站
-- [蓝奏云 IPA 下载](https://github.com/h9fd69bvbx-cell/lanzou-ipa/releases/download/lanzou-v1-9/LanzouCloud.ipa) — 打开蓝奏云网站
-- [GitHub IPA 下载](https://github.com/h9fd69bvbx-cell/lanzou-ipa/releases/download/lanzou-v1-9/GitHubWrapper.ipa) — 打开 GitHub 网站
+- [蓝奏优享 IPA 下载](https://github.com/h9fd69bvbx-cell/lanzouyun-ipa/releases/download/lanzou-v1-9/LanzouWrapper.ipa) — 打开蓝奏优享网站
+- [蓝奏云 IPA 下载](https://github.com/h9fd69bvbx-cell/lanzouyun-ipa/releases/download/lanzou-v1-9/LanzouCloud.ipa) — 打开蓝奏云网站
+- [GitHub IPA 下载](https://github.com/h9fd69bvbx-cell/lanzouyun-ipa/releases/download/lanzou-v1-9/GitHubWrapper.ipa) — 打开 GitHub 网站
 
 ## 怎么安装
 

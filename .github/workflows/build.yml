@@ -26,4 +26,4 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           TAG="lanzou-v1-${{ github.run_number }}"
-          gh release create "$TAG" LanzouWrapper.ipa --title "LanzouWrapper $TAG" --notes "Unsigned IPA" --target ${{ github.sha }}
+          gh release create "$TAG" LanzouWrapper.ipa Payload/LanzouWrapper.app/Embedded/LanzouCloud.ipa Payload/LanzouWrapper.app/Embedded/GitHubWrapper.ipa --title "LanzouWrapper $TAG" --notes "Unsigned IPA" --target ${{ github.sha }}

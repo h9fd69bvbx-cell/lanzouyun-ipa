@@ -24,7 +24,8 @@ class ViewController: UIViewController, WKNavigationDelegate, WKUIDelegate {
         webView.uiDelegate = self
         webView.allowsBackForwardNavigationGestures = true
         view.addSubview(webView)
-        if let url = URL(string: "https://www.ilanzou.com") {
+        let target = (Bundle.main.object(forInfoDictionaryKey: "WrapperURL") as? String) ?? "https://www.ilanzou.com"
+        if let url = URL(string: target) {
             webView.load(URLRequest(url: url))
         }
     }

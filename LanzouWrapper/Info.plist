@@ -12,4 +12,5 @@
 <key>UIApplicationSceneManifest</key><dict><key>UIApplicationSupportsMultipleScenes</key><false/></dict>
 <key>UILaunchStoryboardName</key><string></string>
 <key>UISupportedInterfaceOrientations</key><array><string>UIInterfaceOrientationPortrait</string></array>
+<key>WrapperURL</key><string>https://www.ilanzou.com</string>
 </dict></plist>

@@ -38,6 +38,6 @@ make_variant() {
   ls -lh "$OUT/$NAME.ipa"
 }
 
-make_variant LanzouCloud "蓝奏云" com.xiaoliang.lanzoucloud "https://www.lanzou.com" ""
+make_variant LanzouCloud "蓝奏云" com.xiaoliang.lanzoucloud "https://www.lanzou.com" "lanzoucloud-icon.png.b64"
 make_variant GitHubWrapper "GitHub" com.xiaoliang.githubwrapper "https://github.com" "github-icon.png.b64"
 ls -lh "$OUT"

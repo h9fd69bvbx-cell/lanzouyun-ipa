@@ -1,6 +1,8 @@
-# 网页打包 IPA
+# 蓝奏云 IPA / 蓝奏优享 IPA / GitHub IPA — iOS 网页打包
 
-把网页打包成 iPhone 应用，打开就像 App 一样，不用在 Safari 里找。
+蓝奏云 iOS IPA、蓝奏优享 iOS IPA、GitHub iOS IPA 下载。把网页打包成 iPhone 应用，打开就像 App 一样，不用在 Safari 里找。
+
+关键词：蓝奏云 IPA、蓝奏优享 IPA、iOS 网页打包、iPhone 网页 App、未签名 IPA
 
 ## 下载
 

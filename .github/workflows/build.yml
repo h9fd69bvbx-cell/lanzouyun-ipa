@@ -17,7 +17,7 @@ jobs:
           for s in 40 58 60 80 87 120 180; do sips -z $s $s /tmp/icon-1024.png --out icon-$s.png >/dev/null; done
       - name: Build unsigned
         run: |
-          xcodebuild -project LanzouWrapper.xcodeproj -target LanzouWrapper -configuration Release -sdk iphoneos -derivedDataPath build CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO build
+          xcodebuild -project LanzouWrapper.xcodeproj -scheme LanzouWrapper -configuration Release -sdk iphoneos -derivedDataPath build CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO build
           APP=$(find build -name 'LanzouWrapper.app' -type d | head -1)
           mkdir -p Payload && cp -R "$APP" Payload/
           zip -r LanzouWrapper.ipa Payload
